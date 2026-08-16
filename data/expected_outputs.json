@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "expected_category": "Account & Login",
+    "expected_urgency": "High",
+    "expected_team": "Account Support",
+    "human_review": false
+  },
+  {
+    "id": 2,
+    "expected_category": "Account & Login",
+    "expected_urgency": "High",
+    "expected_team": "Account Support",
+    "human_review": false
+  },
+  {
+    "id": 3,
+    "expected_category": "Security",
+    "expected_urgency": "Critical",
+    "expected_team": "Security Team",
+    "human_review": false
+  },
+  {
+    "id": 4,
+    "expected_category": "Security",
+    "expected_urgency": "Critical",
+    "expected_team": "Security Team",
+    "human_review": false
+  },
+  {
+    "id": 5,
+    "expected_category": "Billing & Payments",
+    "expected_urgency": "High",
+    "expected_team": "Billing Team",
+    "human_review": false
+  },
+  {
+    "id": 6,
+    "expected_category": "Billing & Payments",
+    "expected_urgency": "Medium",
+    "expected_team": "Billing Team",
+    "human_review": false
+  },
+  {
+    "id": 7,
+    "expected_category": "Billing & Payments",
+    "expected_urgency": "Medium",
+    "expected_team": "Billing Team",
+    "human_review": false
+  },
+  {
+    "id": 8,
+    "expected_category": "Technical Issue",
+    "expected_urgency": "High",
+    "expected_team": "Technical Support",
+    "human_review": false
+  },
+  {
+    "id": 9,
+    "expected_category": "Technical Issue",
+    "expected_urgency": "High",
+    "expected_team": "Technical Support",
+    "human_review": false
+  },
+  {
+    "id": 10,
+    "expected_category": "Technical Issue",
+    "expected_urgency": "Medium",
+    "expected_team": "Technical Support",
+    "human_review": false
+  },
+  {
+    "id": 11,
+    "expected_category": "Product/Feature Request",
+    "expected_urgency": "Low",
+    "expected_team": "Product Team",
+    "human_review": false
+  },
+  {
+    "id": 12,
+    "expected_category": "Product/Feature Request",
+    "expected_urgency": "Low",
+    "expected_team": "Product Team",
+    "human_review": false
+  },
+  {
+    "id": 13,
+    "expected_category": "General Support",
+    "expected_urgency": "Medium",
+    "expected_team": "Human Review",
+    "human_review": true
+  },
+  {
+    "id": 14,
+    "expected_category": "General Support",
+    "expected_urgency": "Medium",
+    "expected_team": "Human Review",
+    "human_review": true
+  },
+  {
+    "id": 15,
+    "expected_category": "General Support",
+    "expected_urgency": "Medium",
+    "expected_team": "Human Review",
+    "human_review": true
+  }
+]

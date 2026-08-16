@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "subject": "Unable to login",
+    "body": "I have tried resetting my password three times but I still cannot access my account.",
+    "category": "Account & Login",
+    "urgency": "High",
+    "confidence": 0.9,
+    "assigned_team": "Account Support",
+    "human_review": false,
+    "reason": "The ticket concerns account access or authentication."
+  },
+  {
+    "id": 2,
+    "subject": "Account locked",
+    "body": "My account has been locked after several failed login attempts.",
+    "category": "Account & Login",
+    "urgency": "High",
+    "confidence": 0.9,
+    "assigned_team": "Account Support",
+    "human_review": false,
+    "reason": "The ticket concerns account access or authentication."
+  },
+  {
+    "id": 3,
+    "subject": "Suspicious login activity",
+    "body": "I received login alerts from a location I do not recognize.",
+    "category": "Security",
+    "urgency": "Critical",
+    "confidence": 0.95,
+    "assigned_team": "Security Team",
+    "human_review": false,
+    "reason": "The ticket contains security-related indicators."
+  },
+  {
+    "id": 4,
+    "subject": "Someone hacked my account",
+    "body": "I noticed unauthorized activity and believe my account has been compromised.",
+    "category": "Security",
+    "urgency": "Critical",
+    "confidence": 0.95,
+    "assigned_team": "Security Team",
+    "human_review": false,
+    "reason": "The ticket contains security-related indicators."
+  },
+  {
+    "id": 5,
+    "subject": "Charged twice",
+    "body": "My card was charged twice for the same subscription.",
+    "category": "Billing & Payments",
+    "urgency": "High",
+    "confidence": 0.9,
+    "assigned_team": "Billing Team",
+    "human_review": false,
+    "reason": "The ticket concerns billing or payment."
+  },
+  {
+    "id": 6,
+    "subject": "Request for refund",
+    "body": "I would like to request a refund for my recent purchase.",
+    "category": "Billing & Payments",
+    "urgency": "Medium",
+    "confidence": 0.9,
+    "assigned_team": "Billing Team",
+    "human_review": false,
+    "reason": "The ticket concerns billing or payment."
+  },
+  {
+    "id": 7,
+    "subject": "Invoice problem",
+    "body": "The invoice I received contains an incorrect amount.",
+    "category": "Billing & Payments",
+    "urgency": "Medium",
+    "confidence": 0.9,
+    "assigned_team": "Billing Team",
+    "human_review": false,
+    "reason": "The ticket concerns billing or payment."
+  },
+  {
+    "id": 8,
+    "subject": "Application keeps crashing",
+    "body": "The application crashes every time I try to upload a file.",
+    "category": "Technical Issue",
+    "urgency": "High",
+    "confidence": 0.85,
+    "assigned_team": "Technical Support",
+    "human_review": false,
+    "reason": "The ticket contains technical problem indicators."
+  },
+  {
+    "id": 9,
+    "subject": "Server is down",
+    "body": "Our team cannot access the application because the server appears to be down.",
+    "category": "Technical Issue",
+    "urgency": "High",
+    "confidence": 0.85,
+    "assigned_team": "Technical Support",
+    "human_review": false,
+    "reason": "The ticket contains technical problem indicators."
+  },
+  {
+    "id": 10,
+    "subject": "Unexpected error",
+    "body": "I receive an error message whenever I open the dashboard.",
+    "category": "Technical Issue",
+    "urgency": "Medium",
+    "confidence": 0.85,
+    "assigned_team": "Technical Support",
+    "human_review": false,
+    "reason": "The ticket contains technical problem indicators."
+  },
+  {
+    "id": 11,
+    "subject": "Add dark mode",
+    "body": "Could you add a dark mode feature to the application?",
+    "category": "Product/Feature Request",
+    "urgency": "Low",
+    "confidence": 0.85,
+    "assigned_team": "Product Team",
+    "human_review": false,
+    "reason": "The customer appears to be requesting a product feature."
+  },
+  {
+    "id": 12,
+    "subject": "Feature suggestion",
+    "body": "I would like the ability to export reports as PDF files.",
+    "category": "Product/Feature Request",
+    "urgency": "Low",
+    "confidence": 0.85,
+    "assigned_team": "Product Team",
+    "human_review": false,
+    "reason": "The customer appears to be requesting a product feature."
+  },
+  {
+    "id": 13,
+    "subject": "Something is wrong",
+    "body": "It is not working properly. Please fix it.",
+    "category": "General Support",
+    "urgency": "Medium",
+    "confidence": 0.5,
+    "assigned_team": "Human Review",
+    "human_review": true,
+    "reason": "The ticket does not provide enough information to identify the issue."
+  },
+  {
+    "id": 14,
+    "subject": "Need help",
+    "body": "Please help me with this issue.",
+    "category": "General Support",
+    "urgency": "Medium",
+    "confidence": 0.5,
+    "assigned_team": "Human Review",
+    "human_review": true,
+    "reason": "The ticket does not clearly match a specialized category."
+  },
+  {
+    "id": 15,
+    "subject": "General question",
+    "body": "I have a question about your service.",
+    "category": "General Support",
+    "urgency": "Medium",
+    "confidence": 0.5,
+    "assigned_team": "Human Review",
+    "human_review": true,
+    "reason": "The ticket does not clearly match a specialized category."
+  }
+]
